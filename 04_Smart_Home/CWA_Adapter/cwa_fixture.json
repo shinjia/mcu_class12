@@ -1,0 +1,48 @@
+{
+  "success": "true",
+  "records": {
+    "location": [
+      {
+        "locationName": "臺北市",
+        "weatherElement": [
+          {
+            "elementName": "PoP",
+            "time": [
+              {
+                "startTime": "2026-12-17 18:00:00",
+                "endTime": "2026-12-18 06:00:00",
+                "parameter": {
+                  "parameterName": "20"
+                }
+              }
+            ]
+          },
+          {
+            "elementName": "MaxT",
+            "time": [
+              {
+                "startTime": "2026-12-17 18:00:00",
+                "endTime": "2026-12-18 06:00:00",
+                "parameter": {
+                  "parameterName": "22"
+                }
+              }
+            ]
+          },
+          {
+            "elementName": "MinT",
+            "time": [
+              {
+                "startTime": "2026-12-17 18:00:00",
+                "endTime": "2026-12-18 06:00:00",
+                "parameter": {
+                  "parameterName": "17"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
